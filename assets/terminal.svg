@@ -16,36 +16,36 @@ text {font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
 @media(prefers-reduced-motion:reduce){.scene,.type,.cursor,.echo,.progress{animation:none}.s1{opacity:1}.type{width:740px}.echo{opacity:0}.progress{width:744px}}
 </style>
 <defs><clipPath id="typing"><rect class="type" x="48" y="230" width="740" height="42"/></clipPath></defs>
-<rect width="840" height="360" rx="16" fill="#100c1c"/>
-<path d="M0 54H840" stroke="#382c4b"/>
-<circle cx="27" cy="27" r="5" fill="#ff8cab"/><circle cx="45" cy="27" r="5" fill="#d8c8ff"/><circle cx="63" cy="27" r="5" fill="#8973b4"/>
-<text x="94" y="32" font-size="13" fill="#c3b6d8">~/playground</text><text x="790" y="32" text-anchor="end" font-size="12" fill="#c3b6d8">bash</text>
+<rect width="840" height="360" rx="16" fill="#0b0f0c"/>
+<path d="M0 54H840" stroke="#2c3b30"/>
+<circle cx="27" cy="27" r="5" fill="#ff9b54"/><circle cx="45" cy="27" r="5" fill="#d9f7cc"/><circle cx="63" cy="27" r="5" fill="#739b70"/>
+<text x="94" y="32" font-size="13" fill="#bdcdbb">~/playground</text><text x="790" y="32" text-anchor="end" font-size="12" fill="#bdcdbb">bash</text>
 <g class="scene s1">
-<text x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#b8a0ff">BOOT<tspan class="cursor" font-size="90">_</tspan></text>
-<text class="echo" x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff8cab">BOOT</text>
-<g clip-path="url(#typing)"><text x="48" y="257" font-size="23" fill="#f4ecff">&gt; Hello, world!</text></g>
-<text x="48" y="297" font-size="16" fill="#c3b6d8">Waking up the side projects.</text>
-<text x="790" y="297" text-anchor="end" font-size="12" fill="#c3b6d8">01/04</text>
+<text x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#9dff57">BOOT<tspan class="cursor" font-size="90">_</tspan></text>
+<text class="echo" x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff9b54">BOOT</text>
+<g clip-path="url(#typing)"><text x="48" y="257" font-size="23" fill="#f1f8ed">&gt; Hello, world!</text></g>
+<text x="48" y="297" font-size="16" fill="#bdcdbb">Waking up the side projects.</text>
+<text x="790" y="297" text-anchor="end" font-size="12" fill="#bdcdbb">01/04</text>
 </g>
 <g class="scene s2">
-<text x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#b8a0ff">BUILD<tspan class="cursor" font-size="90">_</tspan></text>
-<text class="echo" x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff8cab">BUILD</text>
-<g clip-path="url(#typing)"><text x="48" y="257" font-size="23" fill="#f4ecff">&gt; Building things for fun.</text></g>
-<text x="48" y="297" font-size="16" fill="#c3b6d8">One tiny idea. Several open tabs.</text>
-<text x="790" y="297" text-anchor="end" font-size="12" fill="#c3b6d8">02/04</text>
+<text x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#9dff57">BUILD<tspan class="cursor" font-size="90">_</tspan></text>
+<text class="echo" x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff9b54">BUILD</text>
+<g clip-path="url(#typing)"><text x="48" y="257" font-size="23" fill="#f1f8ed">&gt; Building things for fun.</text></g>
+<text x="48" y="297" font-size="16" fill="#bdcdbb">One tiny idea. Several open tabs.</text>
+<text x="790" y="297" text-anchor="end" font-size="12" fill="#bdcdbb">02/04</text>
 </g>
 <g class="scene s3">
-<text x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff8cab">BUG<tspan class="cursor" font-size="90">_</tspan></text>
-<text class="echo" x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff8cab">BUG</text>
-<g clip-path="url(#typing)"><text x="48" y="257" font-size="23" fill="#f4ecff">&gt; Probably fixing one more bug...</text></g>
-<text x="48" y="297" font-size="16" fill="#c3b6d8">Plot twist: it was a feature.</text>
-<text x="790" y="297" text-anchor="end" font-size="12" fill="#c3b6d8">03/04</text>
+<text x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff9b54">BUG<tspan class="cursor" font-size="90">_</tspan></text>
+<text class="echo" x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff9b54">BUG</text>
+<g clip-path="url(#typing)"><text x="48" y="257" font-size="23" fill="#f1f8ed">&gt; Probably fixing one more bug...</text></g>
+<text x="48" y="297" font-size="16" fill="#bdcdbb">Plot twist: it was a feature.</text>
+<text x="790" y="297" text-anchor="end" font-size="12" fill="#bdcdbb">03/04</text>
 </g>
 <g class="scene s4">
-<text x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#b8a0ff">SHIP<tspan class="cursor" font-size="90">_</tspan></text>
-<text class="echo" x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff8cab">SHIP</text>
-<g clip-path="url(#typing)"><text x="48" y="257" font-size="23" fill="#f4ecff">&gt; It works on my machine.</text></g>
-<text x="48" y="297" font-size="16" fill="#c3b6d8">Good enough. Launch it. Repeat.</text>
-<text x="790" y="297" text-anchor="end" font-size="12" fill="#c3b6d8">04/04</text>
+<text x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#9dff57">SHIP<tspan class="cursor" font-size="90">_</tspan></text>
+<text class="echo" x="43" y="207" font-size="142" font-weight="800" letter-spacing="-7" fill="#ff9b54">SHIP</text>
+<g clip-path="url(#typing)"><text x="48" y="257" font-size="23" fill="#f1f8ed">&gt; It works on my machine.</text></g>
+<text x="48" y="297" font-size="16" fill="#bdcdbb">Good enough. Launch it. Repeat.</text>
+<text x="790" y="297" text-anchor="end" font-size="12" fill="#bdcdbb">04/04</text>
 </g>
-<rect x="48" y="328" width="744" height="2" fill="#382c4b"/><rect class="progress" x="48" y="328" width="744" height="2" fill="#b8a0ff"/></svg>
+<rect x="48" y="328" width="744" height="2" fill="#2c3b30"/><rect class="progress" x="48" y="328" width="744" height="2" fill="#9dff57"/></svg>
